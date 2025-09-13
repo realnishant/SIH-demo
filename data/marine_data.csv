@@ -1,0 +1,21 @@
+scientificName,commonName,latitude,longitude,region,count,threatLevel,fishingLimit,year,depth
+Sardinella_longiceps,Sardine,9.92,76.28,Kerala Coast,1200,Medium,300,2021,50
+Sardinella_longiceps,Sardine,9.95,76.40,Kerala Coast,980,Medium,300,2022,45
+Mackerel_indicus,Indian_Mackerel,10.05,75.85,Kerala Coast,1500,Low,500,2022,30
+Auxis_thazard,Frigate_Tuna,9.60,76.80,Kerala Coast,500,Medium,200,2020,120
+Rastrelliger_kanagurta,Indian_Mackerel_variant,9.80,76.60,Kerala Coast,700,Low,300,2019,40
+Thunnus_albacares,Yellowfin_Tuna,9.50,76.90,Kerala Coast,300,High,150,2021,130
+Decapterus_russelli,Anchovy,10.10,76.00,Kerala Coast,1800,Medium,400,2022,20
+Euthynnus_affinis,Little_Tuna,9.70,76.35,Kerala Coast,250,Medium,120,2021,100
+Scomberomorus_commerson,King_Mackerel,9.40,76.50,Kerala Coast,120,High,80,2018,60
+Selar_crumenophthalmus,Yellowstripe_Scrold,9.85,76.75,Kerala Coast,900,Low,350,2020,35
+Pomfret_white,White_Pomfret,9.78,76.22,Kerala Coast,220,Medium,90,2019,70
+Tuna_unknown,Common_Tuna,9.65,76.70,Kerala Coast,60,High,50,2022,140
+Dolphin_sp,Dolphin,9.60,75.95,Kerala Coast,8,Critical,0,2020,10
+Coral_rubrum,Red_Coral,10.00,76.10,Kerala Coast,50,High,0,2017,5
+Sphyrna_lewini,Scalloped_Hammerhead,9.55,76.95,Kerala Coast,6,Critical,0,2016,200
+Scolecithrix_brevicauda,Small_Pelagics,9.90,76.30,Kerala Coast,650,Low,300,2021,25
+Mullus_sp,Goatfish,9.88,76.45,Kerala Coast,180,Low,100,2022,40
+Coryphaena_hippurus,Mahi_Mahi,9.30,76.20,Kerala Coast,75,Medium,60,2020,90
+Sphyraena_jello,Barracuda,9.46,76.67,Kerala Coast,95,Medium,80,2019,80
+Clupea_harengus,Herring_like,10.12,76.18,Kerala Coast,400,Medium,200,2022,30
